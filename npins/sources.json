@@ -48,9 +48,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3b8140d21fa0a70b1b38c2ed29853dfe686234a6",
-      "url": "https://github.com/nix-community/home-manager/archive/3b8140d21fa0a70b1b38c2ed29853dfe686234a6.tar.gz",
-      "hash": "sha256-Tp4Kh4R7ID1f2mMCDlb2PiFQ/DZZsnXB2u2juWN+TT4="
+      "revision": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+      "url": "https://github.com/nix-community/home-manager/archive/84b10ba48b25ae0e8a87867684e5f025f550db58.tar.gz",
+      "hash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c="
     },
     "hs-grille": {
       "type": "Git",
