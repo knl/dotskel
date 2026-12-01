@@ -22,9 +22,9 @@
       },
       "branch": "master",
       "submodules": true,
-      "revision": "59cdaa32ae933469bb6a1fb3cadee8a988c15968",
+      "revision": "6d98984005f85136851613be0541c63547d41dd4",
       "url": null,
-      "hash": "sha256-Wu2Tztg+QibAewCBeI3UKxN2mheSU2aoXEtb19RuIPM="
+      "hash": "sha256-feW6N/RIayH+OF13x6NqVaONrb9lo0Kfoab4sdlC2bQ="
     },
     "emacs-overlay": {
       "type": "Git",
