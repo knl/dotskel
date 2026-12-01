@@ -99,9 +99,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9e184d8e05891a5b0444e65acb3a1bdb24eab3b1",
-      "url": "https://github.com/rainstormstudio/nerd-icons.el/archive/9e184d8e05891a5b0444e65acb3a1bdb24eab3b1.tar.gz",
-      "hash": "sha256-TKUzkCNoKBUZyGCbgjmXAgFSSEgpCdwlFvGuJbDgsKk="
+      "revision": "760ea462e5edd431ec530e4d3a6abb7a4e05f95b",
+      "url": "https://github.com/rainstormstudio/nerd-icons.el/archive/760ea462e5edd431ec530e4d3a6abb7a4e05f95b.tar.gz",
+      "hash": "sha256-RK9rBNwdbt1RaPtoSiBOu2JJyinNXu9nnXNv+flLbHI="
     },
     "niv": {
       "type": "Git",
