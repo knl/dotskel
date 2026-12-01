@@ -242,9 +242,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5293de89bcbb9b336f301011708a5ce13ef88e2d",
-      "url": "https://github.com/michel-kraemer/zsh-patina/archive/5293de89bcbb9b336f301011708a5ce13ef88e2d.tar.gz",
-      "hash": "sha256-xrZng9mCeyx2Z+dz1NYcBKjepNPr0qGtqHW6GgXLzPk="
+      "revision": "379619ca9266868263fa0209e9cd18ced1ce98b6",
+      "url": "https://github.com/michel-kraemer/zsh-patina/archive/379619ca9266868263fa0209e9cd18ced1ce98b6.tar.gz",
+      "hash": "sha256-k+VzFlObbNiHuveTIkxVipBAnafCZ1jb0iJ4rtDFTes="
     },
     "zsh-syntax-highlighting": {
       "type": "Git",
