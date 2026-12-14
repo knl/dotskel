@@ -125,9 +125,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "6142879d5d6b54102042a59a3b7ac198cd4699d8",
-      "url": "https://github.com/nixos/nixpkgs/archive/6142879d5d6b54102042a59a3b7ac198cd4699d8.tar.gz",
-      "hash": "sha256-tNiennyNDjJFYtwzZxX4fv3P/CQKB/hvC93pwUQQ5KY="
+      "revision": "bb75e1e06bd53b300af299f94172ce63132749bf",
+      "url": "https://github.com/nixos/nixpkgs/archive/bb75e1e06bd53b300af299f94172ce63132749bf.tar.gz",
+      "hash": "sha256-FO+9cHij9hBiFHC9OhcW5WbXSJjsbWxq64Zjk/W0YFc="
     },
     "powerlevel10k": {
       "type": "Git",
