@@ -138,9 +138,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "610ca4e33874c424acf85b3a533b0a63ba92dfdb",
-      "url": "https://github.com/romkatv/powerlevel10k/archive/610ca4e33874c424acf85b3a533b0a63ba92dfdb.tar.gz",
-      "hash": "sha256-li+rixUPwY/zjS6IAdVQe1QRuQqYbrf9yBfhqFJXbjY="
+      "revision": "00919c410b0b831044202028b0d77caa1a3a2f5a",
+      "url": "https://github.com/romkatv/powerlevel10k/archive/00919c410b0b831044202028b0d77caa1a3a2f5a.tar.gz",
+      "hash": "sha256-VwN4zPnfXR0sk6Xl55SSM+N2SRzTDUOrziqvAW9qFLE="
     },
     "rh": {
       "type": "Git",
