@@ -255,9 +255,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0c549153c86faeac6078497c9c34a4abb11da001",
-      "url": "https://github.com/zsh-users/zsh-syntax-highlighting/archive/0c549153c86faeac6078497c9c34a4abb11da001.tar.gz",
-      "hash": "sha256-PZpGR5kP5SBBnhKEzxtjEA2jWM8xUAGURkyoommG9J4="
+      "revision": "018091c7374aaa1ff5dd352e9c180fbe3dcdab28",
+      "url": "https://github.com/zsh-users/zsh-syntax-highlighting/archive/018091c7374aaa1ff5dd352e9c180fbe3dcdab28.tar.gz",
+      "hash": "sha256-gSenuMXvNJI3c5yWv0xwKIe3sFpywjQWAs9Vngyi/Kw="
     },
     "zsh-you-should-use": {
       "type": "Git",
