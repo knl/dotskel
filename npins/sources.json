@@ -35,9 +35,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "31704f7641a589b4a3f0ce616bb8bf96df9379b1",
-      "url": "https://github.com/nix-community/emacs-overlay/archive/31704f7641a589b4a3f0ce616bb8bf96df9379b1.tar.gz",
-      "hash": "sha256-SXSBcsnEspUrfKBFyf+GVJJPwutacW7g38J1DRE05Ik="
+      "revision": "0aedf8d827f9ba63818630dcfea0bc53f08c3e08",
+      "url": "https://github.com/nix-community/emacs-overlay/archive/0aedf8d827f9ba63818630dcfea0bc53f08c3e08.tar.gz",
+      "hash": "sha256-1Uf6VxCknFOOCbXfu3ogyfqe6VQWgSpQFKVZ5ofPHkc="
     },
     "home-manager": {
       "type": "Git",
